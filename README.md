@@ -11,10 +11,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Hi, I’m Vishnu | MERN Stack Developer & Cybersecurity Enthusiast Solving real world problems with nice better solutions.
-Interested in Web development tools , innovationg with new ideas.
+
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00BFFF&width=435&lines=Hi+I'm+Vishnu+👋;MERN+Stack+Developer;Cybersecurity+Enthusiast;AI+Learner)](https://git.io/typing-svg)
+
+Hi, I’m Vishnu | MERN Stack Developer & Cybersecurity Enthusiast Solving real world problems with nice better solutions.
+Interested in Web development tools , innovationg with new ideas.
 
 ### 🚀 Tech Stack
 ![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)
